@@ -1,0 +1,121 @@
+response_id,location_id,location_name,latitude,longitude,time_of_observation,street_lighting,crowd_level,visibility,cctv_present,police_presence,women_seen_walking,open_shops_after_8pm,public_transport_available,road_condition,feeling_of_safety,observer_name
+1,loc_01,ABES Gate No. 2 Road,28.6913,77.509,Morning,4,4,4,Yes,No,4,4,Yes,4,6,seed_data
+2,loc_01,ABES Gate No. 2 Road,28.6913,77.509,Afternoon,4,4,4,Yes,No,4,3,Yes,4,6,seed_data
+3,loc_01,ABES Gate No. 2 Road,28.6913,77.509,Evening,4,4,3,Yes,No,3,3,Yes,4,7,seed_data
+4,loc_01,ABES Gate No. 2 Road,28.6913,77.509,Night,3,3,3,No,Yes,2,3,Yes,4,5,seed_data
+5,loc_02,Crossing Republic Road,28.61,77.413,Morning,3,3,3,Yes,Yes,2,2,Yes,3,5,seed_data
+6,loc_02,Crossing Republic Road,28.61,77.413,Afternoon,3,3,3,No,No,3,2,No,3,5,seed_data
+7,loc_02,Crossing Republic Road,28.61,77.413,Evening,3,3,3,No,No,2,2,Yes,3,4,seed_data
+8,loc_02,Crossing Republic Road,28.61,77.413,Night,1,2,2,Yes,No,1,2,Yes,3,3,seed_data
+9,loc_03,Crossing Republic Roundabout,28.608,77.411,Morning,3,3,3,No,No,2,3,Yes,3,4,seed_data
+10,loc_03,Crossing Republic Roundabout,28.608,77.411,Afternoon,3,3,3,Yes,Yes,2,3,Yes,3,6,seed_data
+11,loc_03,Crossing Republic Roundabout,28.608,77.411,Evening,2,3,3,Yes,Yes,2,2,Yes,3,5,seed_data
+12,loc_03,Crossing Republic Roundabout,28.608,77.411,Night,2,1,2,Yes,No,2,1,No,3,3,seed_data
+13,loc_04,Shahberi,28.595,77.435,Morning,2,2,2,No,Yes,1,1,No,3,4,seed_data
+14,loc_04,Shahberi,28.595,77.435,Afternoon,2,2,2,No,Yes,1,1,No,2,2,seed_data
+15,loc_04,Shahberi,28.595,77.435,Evening,1,2,1,No,No,1,1,No,2,2,seed_data
+16,loc_04,Shahberi,28.595,77.435,Night,1,1,1,No,Yes,0,1,No,2,1,seed_data
+17,loc_05,Grand Trunk Road,28.67,77.45,Morning,3,3,3,No,No,2,2,No,3,4,seed_data
+18,loc_05,Grand Trunk Road,28.67,77.45,Afternoon,3,3,3,No,No,2,2,Yes,3,5,seed_data
+19,loc_05,Grand Trunk Road,28.67,77.45,Evening,3,3,3,Yes,No,2,3,Yes,3,4,seed_data
+20,loc_05,Grand Trunk Road,28.67,77.45,Night,2,1,2,No,No,2,2,Yes,3,4,seed_data
+21,loc_06,Maharana Pratap Road (towards Naya Ghaziabad Stn),28.665,77.46,Morning,3,3,3,Yes,No,2,2,Yes,3,6,seed_data
+22,loc_06,Maharana Pratap Road (towards Naya Ghaziabad Stn),28.665,77.46,Afternoon,3,3,3,Yes,No,3,3,No,3,5,seed_data
+23,loc_06,Maharana Pratap Road (towards Naya Ghaziabad Stn),28.665,77.46,Evening,3,3,3,No,Yes,2,2,No,3,5,seed_data
+24,loc_06,Maharana Pratap Road (towards Naya Ghaziabad Stn),28.665,77.46,Night,1,1,2,No,Yes,1,2,Yes,3,3,seed_data
+25,loc_07,Naya Ghaziabad Train Station,28.663,77.465,Morning,3,3,3,No,Yes,3,2,Yes,3,5,seed_data
+26,loc_07,Naya Ghaziabad Train Station,28.663,77.465,Afternoon,3,3,3,Yes,No,3,2,Yes,3,6,seed_data
+27,loc_07,Naya Ghaziabad Train Station,28.663,77.465,Evening,3,3,3,Yes,No,2,2,No,3,3,seed_data
+28,loc_07,Naya Ghaziabad Train Station,28.663,77.465,Night,2,1,2,No,Yes,1,1,No,3,3,seed_data
+29,loc_08,Loni Outer Lanes,28.75,77.29,Morning,2,2,2,Yes,No,2,2,Yes,2,3,seed_data
+30,loc_08,Loni Outer Lanes,28.75,77.29,Afternoon,1,2,2,Yes,No,2,2,Yes,2,4,seed_data
+31,loc_08,Loni Outer Lanes,28.75,77.29,Evening,2,2,2,No,Yes,1,1,No,2,3,seed_data
+32,loc_08,Loni Outer Lanes,28.75,77.29,Night,1,1,1,Yes,No,1,1,No,2,2,seed_data
+33,loc_09,Dasna Outer Lanes,28.63,77.58,Morning,2,2,2,No,Yes,2,2,No,3,4,seed_data
+34,loc_09,Dasna Outer Lanes,28.63,77.58,Afternoon,2,2,2,Yes,No,2,1,No,2,3,seed_data
+35,loc_09,Dasna Outer Lanes,28.63,77.58,Evening,2,1,1,Yes,No,2,2,Yes,2,2,seed_data
+36,loc_09,Dasna Outer Lanes,28.63,77.58,Night,1,1,1,Yes,No,0,1,Yes,2,1,seed_data
+37,loc_10,Mohan Nagar Intersection,28.685,77.355,Morning,3,3,3,Yes,No,3,2,No,3,6,seed_data
+38,loc_10,Mohan Nagar Intersection,28.685,77.355,Afternoon,3,3,3,No,No,2,3,Yes,3,6,seed_data
+39,loc_10,Mohan Nagar Intersection,28.685,77.355,Evening,3,2,2,Yes,No,2,2,Yes,3,5,seed_data
+40,loc_10,Mohan Nagar Intersection,28.685,77.355,Night,2,2,2,Yes,Yes,1,1,No,3,3,seed_data
+41,loc_11,Sahibabad,28.675,77.345,Morning,3,3,3,No,No,2,2,Yes,3,5,seed_data
+42,loc_11,Sahibabad,28.675,77.345,Afternoon,3,3,3,Yes,Yes,2,2,Yes,3,4,seed_data
+43,loc_11,Sahibabad,28.675,77.345,Evening,3,3,2,No,No,2,2,Yes,3,5,seed_data
+44,loc_11,Sahibabad,28.675,77.345,Night,1,2,1,No,No,1,1,No,3,4,seed_data
+45,loc_12,Loha Mandi,28.669,77.455,Morning,3,3,3,No,No,3,3,Yes,3,5,seed_data
+46,loc_12,Loha Mandi,28.669,77.455,Afternoon,3,3,3,Yes,Yes,3,3,Yes,3,5,seed_data
+47,loc_12,Loha Mandi,28.669,77.455,Evening,2,2,2,Yes,No,2,2,No,3,4,seed_data
+48,loc_12,Loha Mandi,28.669,77.455,Night,2,2,2,Yes,No,2,2,No,3,4,seed_data
+49,loc_13,NH-9 Underpasses,28.66,77.42,Morning,2,2,2,No,No,2,2,No,2,3,seed_data
+50,loc_13,NH-9 Underpasses,28.66,77.42,Afternoon,2,2,2,Yes,No,2,2,Yes,2,2,seed_data
+51,loc_13,NH-9 Underpasses,28.66,77.42,Evening,2,1,2,No,Yes,1,1,No,2,2,seed_data
+52,loc_13,NH-9 Underpasses,28.66,77.42,Night,1,1,1,Yes,No,1,0,Yes,2,1,seed_data
+53,loc_14,Vasundhara,28.662,77.38,Morning,3,3,3,No,No,3,3,Yes,3,4,seed_data
+54,loc_14,Vasundhara,28.662,77.38,Afternoon,3,3,3,Yes,No,3,2,No,3,4,seed_data
+55,loc_14,Vasundhara,28.662,77.38,Evening,3,3,2,Yes,Yes,2,3,Yes,3,4,seed_data
+56,loc_14,Vasundhara,28.662,77.38,Night,2,2,1,No,No,1,1,No,3,3,seed_data
+57,loc_15,Outside Vaishali / Kaushambi Metro,28.648,77.326,Morning,4,4,4,Yes,No,4,3,No,4,8,seed_data
+58,loc_15,Outside Vaishali / Kaushambi Metro,28.648,77.326,Afternoon,4,4,4,No,Yes,4,3,Yes,4,7,seed_data
+59,loc_15,Outside Vaishali / Kaushambi Metro,28.648,77.326,Evening,4,4,4,Yes,No,3,3,Yes,4,6,seed_data
+60,loc_15,Outside Vaishali / Kaushambi Metro,28.648,77.326,Night,3,2,3,No,Yes,3,3,Yes,3,6,seed_data
+61,loc_16,Noida Electronic City Metro Station,28.623,77.37,Morning,4,4,4,No,No,4,3,No,3,6,seed_data
+62,loc_16,Noida Electronic City Metro Station,28.623,77.37,Afternoon,4,4,4,Yes,No,3,4,Yes,4,7,seed_data
+63,loc_16,Noida Electronic City Metro Station,28.623,77.37,Evening,4,3,3,Yes,No,3,3,Yes,4,7,seed_data
+64,loc_16,Noida Electronic City Metro Station,28.623,77.37,Night,3,3,3,Yes,Yes,2,2,Yes,4,5,seed_data
+65,loc_17,Old Ghaziabad Railway Station,28.667,77.426,Morning,3,3,3,Yes,No,2,3,No,3,5,seed_data
+66,loc_17,Old Ghaziabad Railway Station,28.667,77.426,Afternoon,3,3,3,Yes,No,2,2,No,3,4,seed_data
+67,loc_17,Old Ghaziabad Railway Station,28.667,77.426,Evening,3,2,3,Yes,No,2,2,Yes,3,4,seed_data
+68,loc_17,Old Ghaziabad Railway Station,28.667,77.426,Night,2,2,2,Yes,No,1,2,No,3,3,seed_data
+69,loc_18,Lal Kuan,28.648,77.47,Morning,2,2,2,Yes,Yes,1,2,Yes,2,3,seed_data
+70,loc_18,Lal Kuan,28.648,77.47,Afternoon,2,2,2,No,No,2,2,No,2,3,seed_data
+71,loc_18,Lal Kuan,28.648,77.47,Evening,2,2,2,Yes,Yes,1,2,No,2,2,seed_data
+72,loc_18,Lal Kuan,28.648,77.47,Night,1,1,1,No,No,0,0,No,2,1,seed_data
+73,loc_19,Hindon Riverside Roads,28.68,77.41,Morning,1,2,2,No,No,2,2,Yes,2,4,seed_data
+74,loc_19,Hindon Riverside Roads,28.68,77.41,Afternoon,2,2,2,Yes,No,2,2,Yes,2,3,seed_data
+75,loc_19,Hindon Riverside Roads,28.68,77.41,Evening,2,2,1,No,No,2,2,No,2,2,seed_data
+76,loc_19,Hindon Riverside Roads,28.68,77.41,Night,1,1,1,No,No,0,1,No,2,1,seed_data
+77,loc_20,GT Road Service Lanes,28.672,77.44,Morning,3,3,3,Yes,No,3,2,No,3,6,seed_data
+78,loc_20,GT Road Service Lanes,28.672,77.44,Afternoon,3,3,3,Yes,No,2,3,No,3,4,seed_data
+79,loc_20,GT Road Service Lanes,28.672,77.44,Evening,3,3,3,Yes,Yes,2,3,Yes,3,4,seed_data
+80,loc_20,GT Road Service Lanes,28.672,77.44,Night,2,2,2,No,Yes,2,1,No,3,4,seed_data
+81,loc_21,Raj Nagar Extension,28.696,77.427,Morning,4,4,4,No,Yes,3,3,Yes,4,7,seed_data
+82,loc_21,Raj Nagar Extension,28.696,77.427,Afternoon,4,4,4,Yes,No,3,4,Yes,4,7,seed_data
+83,loc_21,Raj Nagar Extension,28.696,77.427,Evening,4,3,4,No,No,3,3,Yes,4,7,seed_data
+84,loc_21,Raj Nagar Extension,28.696,77.427,Night,3,3,3,Yes,No,2,2,Yes,4,6,seed_data
+85,loc_22,Kavi Nagar,28.665,77.437,Morning,3,3,3,No,No,3,2,Yes,3,6,seed_data
+86,loc_22,Kavi Nagar,28.665,77.437,Afternoon,3,3,3,No,No,3,3,Yes,3,5,seed_data
+87,loc_22,Kavi Nagar,28.665,77.437,Evening,3,3,3,No,Yes,2,2,Yes,3,5,seed_data
+88,loc_22,Kavi Nagar,28.665,77.437,Night,2,2,1,Yes,No,1,1,No,3,3,seed_data
+89,loc_23,Nehru Nagar,28.673,77.433,Morning,3,3,3,No,No,3,2,Yes,3,5,seed_data
+90,loc_23,Nehru Nagar,28.673,77.433,Afternoon,3,3,3,No,Yes,2,2,Yes,3,5,seed_data
+91,loc_23,Nehru Nagar,28.673,77.433,Evening,3,2,3,No,Yes,2,2,No,3,5,seed_data
+92,loc_23,Nehru Nagar,28.673,77.433,Night,2,2,2,No,No,1,2,No,3,4,seed_data
+93,loc_24,Shastri Nagar,28.687,77.418,Morning,4,4,4,No,No,3,3,Yes,4,6,seed_data
+94,loc_24,Shastri Nagar,28.687,77.418,Afternoon,4,4,4,Yes,No,4,3,No,4,7,seed_data
+95,loc_24,Shastri Nagar,28.687,77.418,Evening,4,4,4,Yes,Yes,3,3,Yes,4,7,seed_data
+96,loc_24,Shastri Nagar,28.687,77.418,Night,3,3,3,No,Yes,3,2,Yes,4,6,seed_data
+97,loc_25,Govindpuram,28.705,77.418,Morning,3,3,3,No,Yes,2,2,No,3,6,seed_data
+98,loc_25,Govindpuram,28.705,77.418,Afternoon,3,3,3,No,Yes,2,2,No,3,5,seed_data
+99,loc_25,Govindpuram,28.705,77.418,Evening,2,3,2,Yes,No,2,3,Yes,3,4,seed_data
+100,loc_25,Govindpuram,28.705,77.418,Night,2,1,2,Yes,No,1,1,Yes,3,4,seed_data
+101,loc_26,Sanjay Nagar,28.69,77.402,Morning,4,4,4,No,Yes,3,3,Yes,4,7,seed_data
+102,loc_26,Sanjay Nagar,28.69,77.402,Afternoon,4,4,4,Yes,No,3,3,Yes,3,8,seed_data
+103,loc_26,Sanjay Nagar,28.69,77.402,Evening,4,3,4,Yes,Yes,4,3,No,3,6,seed_data
+104,loc_26,Sanjay Nagar,28.69,77.402,Night,3,2,3,Yes,Yes,3,2,Yes,3,4,seed_data
+105,loc_27,Patel Nagar,28.664,77.431,Morning,3,3,3,Yes,No,3,2,Yes,3,4,seed_data
+106,loc_27,Patel Nagar,28.664,77.431,Afternoon,3,3,3,Yes,No,2,2,Yes,3,5,seed_data
+107,loc_27,Patel Nagar,28.664,77.431,Evening,3,2,2,No,Yes,2,2,Yes,3,5,seed_data
+108,loc_27,Patel Nagar,28.664,77.431,Night,2,2,2,Yes,No,2,2,No,3,3,seed_data
+109,loc_28,RDC Raj Nagar,28.679,77.423,Morning,4,4,4,Yes,Yes,3,3,Yes,4,6,seed_data
+110,loc_28,RDC Raj Nagar,28.679,77.423,Afternoon,5,4,4,Yes,Yes,4,4,Yes,4,7,seed_data
+111,loc_28,RDC Raj Nagar,28.679,77.423,Evening,4,3,3,Yes,No,4,3,No,4,6,seed_data
+112,loc_28,RDC Raj Nagar,28.679,77.423,Night,3,2,3,Yes,Yes,3,2,No,4,6,seed_data
+113,loc_29,Turab Nagar Market,28.658,77.436,Morning,3,3,3,No,No,2,3,No,3,4,seed_data
+114,loc_29,Turab Nagar Market,28.658,77.436,Afternoon,3,3,3,Yes,No,3,2,Yes,3,4,seed_data
+115,loc_29,Turab Nagar Market,28.658,77.436,Evening,3,2,3,Yes,No,2,2,No,3,4,seed_data
+116,loc_29,Turab Nagar Market,28.658,77.436,Night,1,2,2,Yes,No,1,1,Yes,3,2,seed_data
+117,loc_30,Ghanta Ghar,28.666,77.428,Morning,3,3,3,Yes,No,2,2,No,3,5,seed_data
+118,loc_30,Ghanta Ghar,28.666,77.428,Afternoon,3,3,3,Yes,Yes,3,2,Yes,3,5,seed_data
+119,loc_30,Ghanta Ghar,28.666,77.428,Evening,3,3,2,No,Yes,2,3,No,3,5,seed_data
+120,loc_30,Ghanta Ghar,28.666,77.428,Night,2,2,1,Yes,Yes,2,2,No,3,2,seed_data
